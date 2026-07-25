@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indiana 7th Grade Social Studies Digital Textbook</title>
+  <meta name="description" content="Interactive Online Digital Textbook aligned with Indiana Academic Standards for 7th Grade Social Studies (World Regions & Cultures - Eastern Hemisphere).">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="theme-light">
+  <div id="app">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <span class="brand-badge">Indiana Standard Aligned</span>
+        <h1>7th Grade Social Studies</h1>
+        <p>World Regions & Cultures</p>
+      </div>
+
+      <nav class="nav-tabs">
+        <button class="nav-tab-btn active" id="tab-home-btn">🏠 Home</button>
+        <button class="nav-tab-btn" id="tab-units-btn">📚 Units</button>
+        <button class="nav-tab-btn" id="tab-glossary-btn">📖 Glossary</button>
+        <button class="nav-tab-btn" id="tab-standards-btn">🎯 Standards</button>
+      </nav>
+
+      <div class="sidebar-content" id="sidebar-nav-content">
+        <!-- Dynamic Navigation Content rendered via JS -->
+      </div>
+    </aside>
+
+    <!-- Main Application Area -->
+    <main class="main-wrapper">
+      <!-- Top Navigation Toolbar -->
+      <header class="top-toolbar">
+        <div class="toolbar-title-group">
+          <button class="toggle-sidebar-btn" id="toggle-sidebar-btn" title="Toggle Sidebar">☰</button>
+          <h2 id="toolbar-title">Unit 1: Geographical & Historical Tools</h2>
+        </div>
+
+        <div class="toolbar-controls">
+          <div class="theme-selector">
+            <button class="theme-btn active" data-theme="light">Light</button>
+            <button class="theme-btn" data-theme="sepia">Sepia</button>
+            <button class="theme-btn" data-theme="dark">Dark</button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Scrollable Main Viewport -->
+      <div class="content-scrollable" id="main-content-viewport">
+        <!-- Dynamic View Content (Textbook Reader / Standards Tracker / Google Drive Importer) -->
+      </div>
+    </main>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
